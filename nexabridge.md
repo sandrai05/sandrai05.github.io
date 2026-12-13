@@ -1,4 +1,3 @@
-
 ---
 layout: default
 title: NexaBridge Financial
@@ -26,9 +25,20 @@ title: NexaBridge Financial
 
 .nb-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
     gap: 15px;
     margin: 24px 0;
+}
+
+.nb-grid-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.nb-grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.nb-grid-auto {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
 }
 
 .nb-stat {
@@ -57,6 +67,8 @@ title: NexaBridge Financial
     padding: 20px;
     border: 1px solid #dce5eb;
     border-radius: 10px;
+    height: 100%;
+    box-sizing: border-box;
 }
 
 .nb-card h3 {
@@ -99,6 +111,8 @@ title: NexaBridge Financial
     padding: 20px;
     border-radius: 10px;
     color: #243746;
+    height: 100%;
+    box-sizing: border-box;
 }
 
 .nb-layer h3 {
@@ -217,20 +231,46 @@ title: NexaBridge Financial
     margin-bottom: 0;
 }
 
-@media screen and (max-width: 600px) {
-    .nb-grid {
+.nb-table-wrap {
+    margin: 20px 0 28px;
+    overflow-x: auto;
+}
+
+.nb-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.nb-table th,
+.nb-table td {
+    border: 1px solid #dce5eb;
+    padding: 14px 16px;
+    vertical-align: top;
+    text-align: left;
+}
+
+.nb-table th {
+    background: #f5f8fa;
+    color: #092f43;
+    font-weight: 700;
+}
+
+.nb-table td strong {
+    color: #092f43;
+}
+
+@media screen and (max-width: 900px) {
+    .nb-grid-4 {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px;
     }
 
-    .nb-stat {
-        padding: 16px 10px;
+    .nb-grid-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+}
 
-    .nb-stat strong {
-        font-size: 22px;
-    }
-
+@media screen and (max-width: 600px) {
     .nb-split {
         flex-direction: column;
     }
@@ -248,11 +288,23 @@ title: NexaBridge Financial
     .nb-hero {
         padding: 20px;
     }
-}
 
-@media screen and (max-width: 400px) {
-    .nb-grid {
+    .nb-grid-4,
+    .nb-grid-3,
+    .nb-grid-auto {
         grid-template-columns: 1fr;
+    }
+
+    .nb-stat {
+        padding: 16px 10px;
+    }
+
+    .nb-stat strong {
+        font-size: 22px;
+    }
+
+    .nb-table {
+        table-layout: auto;
     }
 }
 </style>
@@ -296,17 +348,15 @@ title: NexaBridge Financial
 
 ## Project Overview
 
-This personal capstone consolidates the knowledge and technical competencies acquired during the first semester of my Master of Data Science and Analytics program at the University of Calgary.
+This personal capstone consolidates the knowledge and technical competencies developed during the first semester of my Master of Data Science and Analytics program at the University of Calgary.
 
-The project integrates foundational concepts in working with data and visualization, statistical data analysis, statistical modelling, and working with data at scale within a practical, industry-oriented environment.
+The project brings together working with data and visualization, statistical data analysis, statistical modelling, and working with data at scale within a practical, industry-oriented environment.
 
-Using a fictional financial technology company, NexaBridge Financial, the project explores how organizations collect, process, manage, analyze and leverage data to support business decisions.
-
-Rather than approaching each data discipline as an independent technical exercise, the project establishes an interconnected data ecosystem in which the outputs of one functional area serve as inputs for another.
+Using NexaBridge Financial, a financial technology company, the project establishes an interconnected data ecosystem in which the outputs of one functional area serve as inputs for another.
 
 The implementation spans data engineering, analytics engineering, business intelligence, data science and workflow automation, covering the end-to-end data lifecycle from operational data collection to business insights and predictive analytics.
 
-<div class="nb-grid">
+<div class="nb-grid nb-grid-4">
     <div class="nb-stat">
         <strong>4</strong>
         <span>Interconnected Technical Projects</span>
@@ -327,16 +377,50 @@ The implementation spans data engineering, analytics engineering, business intel
 
 ### Project at a Glance
 
-| Attribute | Details |
-|---|---|
-| Industry | Financial Services & FinTech |
-| Project Type | Personal Capstone |
-| Academic Program | Master of Data Science and Analytics |
-| Specialization | Data Science |
-| Implementation | End-to-End Data Ecosystem |
-| Data Sources | Relational Databases, REST APIs and Files |
-| Data Classification | Synthetic Business Data |
-| Project Start | December 2026 |
+<div class="nb-table-wrap">
+    <table class="nb-table">
+        <thead>
+            <tr>
+                <th style="width: 28%;">Attribute</th>
+                <th>Details</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Industry</strong></td>
+                <td>Financial Services &amp; FinTech</td>
+            </tr>
+            <tr>
+                <td><strong>Project Type</strong></td>
+                <td>Personal Capstone</td>
+            </tr>
+            <tr>
+                <td><strong>Academic Program</strong></td>
+                <td>Master of Data Science and Analytics</td>
+            </tr>
+            <tr>
+                <td><strong>Specialization</strong></td>
+                <td>Data Science</td>
+            </tr>
+            <tr>
+                <td><strong>Implementation</strong></td>
+                <td>End-to-End Data Ecosystem</td>
+            </tr>
+            <tr>
+                <td><strong>Data Sources</strong></td>
+                <td>Relational Databases, REST APIs and Files</td>
+            </tr>
+            <tr>
+                <td><strong>Data Classification</strong></td>
+                <td>Synthetic Business Data</td>
+            </tr>
+            <tr>
+                <td><strong>Project Start</strong></td>
+                <td>December 2026</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
 
 ---
 
@@ -349,7 +433,7 @@ The implementation spans data engineering, analytics engineering, business intel
 <div class="nb-split">
     <div>
         <p>
-            NexaBridge Financial is a fictional Canadian financial
+            NexaBridge Financial is a Canadian financial
             technology company specializing in digital payment
             processing, merchant services and consumer lending.
         </p>
@@ -376,7 +460,7 @@ The implementation spans data engineering, analytics engineering, business intel
 
 ### Company at a Glance
 
-<div class="nb-grid">
+<div class="nb-grid nb-grid-4">
     <div class="nb-stat">
         <strong>50,000</strong>
         <span>Customers</span>
@@ -410,8 +494,6 @@ The implementation spans data engineering, analytics engineering, business intel
         <span>Historical Business Activity</span>
     </div>
 </div>
-
-*These figures describe the scale of the fictional business environment. The project uses synthetic data designed to simulate realistic financial, operational and customer behaviour patterns. No real customer or confidential financial information is used.*
 
 ---
 
@@ -451,15 +533,46 @@ The implementation spans data engineering, analytics engineering, business intel
 
 ### Departmental Business Challenges
 
-| Department | Business Challenge |
-|---|---|
-| **Finance** | Revenue reporting, reconciliation and profitability analysis |
-| **Risk Management** | Loan delinquency monitoring and predictive risk assessment |
-| **Operations** | Transaction failures, processing performance and operational efficiency |
-| **Customer Success** | Customer satisfaction, service efficiency and retention |
-| **Marketing** | Customer acquisition, campaign effectiveness and return on investment |
-| **Technology** | Data integration, infrastructure, automation and data quality |
-| **Executive Leadership** | Consolidated performance monitoring and strategic decision-making |
+<div class="nb-table-wrap">
+    <table class="nb-table">
+        <thead>
+            <tr>
+                <th style="width: 26%;">Department</th>
+                <th>Business Challenge</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Finance</strong></td>
+                <td>Revenue reporting, reconciliation and profitability analysis</td>
+            </tr>
+            <tr>
+                <td><strong>Risk Management</strong></td>
+                <td>Loan delinquency monitoring and predictive risk assessment</td>
+            </tr>
+            <tr>
+                <td><strong>Operations</strong></td>
+                <td>Transaction failures, processing performance and operational efficiency</td>
+            </tr>
+            <tr>
+                <td><strong>Customer Success</strong></td>
+                <td>Customer satisfaction, service efficiency and retention</td>
+            </tr>
+            <tr>
+                <td><strong>Marketing</strong></td>
+                <td>Customer acquisition, campaign effectiveness and return on investment</td>
+            </tr>
+            <tr>
+                <td><strong>Technology</strong></td>
+                <td>Data integration, infrastructure, automation and data quality</td>
+            </tr>
+            <tr>
+                <td><strong>Executive Leadership</strong></td>
+                <td>Consolidated performance monitoring and strategic decision-making</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
 
 <div class="nb-callout">
     <h3>Strategic Initiative</h3>
@@ -480,7 +593,7 @@ The implementation spans data engineering, analytics engineering, business intel
 
 ## Project Objectives
 
-<div class="nb-grid">
+<div class="nb-grid nb-grid-3">
     <div class="nb-card">
         <h3>Integrated Data Foundation</h3>
         <p>
@@ -496,7 +609,7 @@ The implementation spans data engineering, analytics engineering, business intel
         </p>
     </div>
     <div class="nb-card">
-        <h3>Data Quality & Consistency</h3>
+        <h3>Data Quality &amp; Consistency</h3>
         <p>
             Establish validation processes, reusable analytical
             models and consistent business metric definitions.
@@ -559,7 +672,7 @@ The analytical lakehouse follows a Medallion Architecture, organizing data into 
 
 Each layer serves a distinct purpose in transforming raw operational records into reliable, business-ready information.
 
-<div class="nb-grid">
+<div class="nb-grid nb-grid-3">
     <div class="nb-layer nb-bronze">
         <h3>Bronze Layer</h3>
         <strong>Raw Data</strong>
@@ -629,7 +742,7 @@ The implementation consists of four interconnected technical projects, supported
 
 Each project represents a distinct professional role within the organization and contributes to the development of the overall data ecosystem.
 
-<div class="nb-grid">
+<div class="nb-grid nb-grid-auto">
     <div class="nb-card">
         <span class="nb-project-number">PROJECT 01</span>
         <h3>Data Engineering</h3>
@@ -667,7 +780,7 @@ Each project represents a distinct professional role within the organization and
     </div>
     <div class="nb-card">
         <span class="nb-project-number">PROJECT 03</span>
-        <h3>Business Analytics & Intelligence</h3>
+        <h3>Business Analytics &amp; Intelligence</h3>
         <p>
             Apply exploratory data analysis, statistical
             inference, visualization and business intelligence
@@ -684,7 +797,7 @@ Each project represents a distinct professional role within the organization and
     </div>
     <div class="nb-card">
         <span class="nb-project-number">PROJECT 04</span>
-        <h3>Data Science & Predictive Analytics</h3>
+        <h3>Data Science &amp; Predictive Analytics</h3>
         <p>
             Apply statistical modelling, feature engineering,
             classification and model evaluation to support
@@ -702,7 +815,7 @@ Each project represents a distinct professional role within the organization and
 </div>
 
 <div class="nb-callout">
-    <h3>Shared Infrastructure — Automation & Integration</h3>
+    <h3>Shared Infrastructure — Automation &amp; Integration</h3>
     <p>
         Workflow orchestration, data quality monitoring,
         error handling, scheduled execution and automated
@@ -806,7 +919,7 @@ The project's technology stack combines programming, statistical analysis, datab
 
 The ecosystem is designed to demonstrate how different data professionals contribute to a shared organizational data strategy and how technical capabilities translate into measurable business value.
 
-<div class="nb-grid">
+<div class="nb-grid nb-grid-auto">
     <div class="nb-card">
         <h3>Reliable Data Infrastructure</h3>
         <ul>
@@ -882,7 +995,7 @@ The capstone is organized into interconnected sections covering the complete dat
 
 <div class="nb-explore">
     <span class="nb-project-number">FOUNDATION</span>
-    <h3>Project Planning & Architecture</h3>
+    <h3>Project Planning &amp; Architecture</h3>
     <p>
         Business requirements, stakeholder needs, system
         architecture, technology selection, data source
@@ -913,7 +1026,7 @@ The capstone is organized into interconnected sections covering the complete dat
 
 <div class="nb-explore">
     <span class="nb-project-number">PROJECT 03</span>
-    <h3>Business Analytics & Intelligence</h3>
+    <h3>Business Analytics &amp; Intelligence</h3>
     <p>
         Business performance analysis, exploratory data
         analysis, statistical inference, hypothesis testing,
@@ -924,7 +1037,7 @@ The capstone is organized into interconnected sections covering the complete dat
 
 <div class="nb-explore">
     <span class="nb-project-number">PROJECT 04</span>
-    <h3>Data Science & Predictive Analytics</h3>
+    <h3>Data Science &amp; Predictive Analytics</h3>
     <p>
         Feature engineering, statistical modelling,
         classification, model evaluation, risk scoring
@@ -934,7 +1047,7 @@ The capstone is organized into interconnected sections covering the complete dat
 
 <div class="nb-explore">
     <span class="nb-project-number">SHARED INFRASTRUCTURE</span>
-    <h3>Automation & Integration</h3>
+    <h3>Automation &amp; Integration</h3>
     <p>
         Workflow orchestration, pipeline monitoring,
         error handling, operational notifications
@@ -944,7 +1057,7 @@ The capstone is organized into interconnected sections covering the complete dat
 
 <div class="nb-explore">
     <span class="nb-project-number">FINAL EVALUATION</span>
-    <h3>Project Completion & Evaluation</h3>
+    <h3>Project Completion &amp; Evaluation</h3>
     <p>
         Implementation results, technical performance,
         business findings, challenges and resolutions,
