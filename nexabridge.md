@@ -352,7 +352,7 @@ This personal capstone consolidates the knowledge and technical competencies dev
 
 The project brings together working with data and visualization, statistical data analysis, statistical modelling, and working with data at scale within a practical, industry-oriented environment.
 
-Using NexaBridge Financial, a financial technology company, the project establishes an interconnected data ecosystem in which the outputs of one functional area serve as inputs for another.
+The project establishes an interconnected data ecosystem in which the outputs of one functional area serve as inputs for another.
 
 The implementation spans data engineering, analytics engineering, business intelligence, data science and workflow automation, covering the end-to-end data lifecycle from operational data collection to business insights and predictive analytics.
 
@@ -366,7 +366,7 @@ The implementation spans data engineering, analytics engineering, business intel
         <span>Primary Data Source Types</span>
     </div>
     <div class="nb-stat">
-        <strong>7</strong>
+        <strong>10</strong>
         <span>Business Departments</span>
     </div>
     <div class="nb-stat">
@@ -433,7 +433,7 @@ The implementation spans data engineering, analytics engineering, business intel
 <div class="nb-split">
     <div>
         <p>
-            NexaBridge Financial is a Canadian financial
+            NexaBridge Financial is a fictional Canadian financial
             technology company specializing in digital payment
             processing, merchant services and consumer lending.
         </p>
@@ -459,6 +459,8 @@ The implementation spans data engineering, analytics engineering, business intel
 </div>
 
 ### Company at a Glance
+
+The following figures describe the target scale of the business scenario; implementation volumes are determined by the project scope and available infrastructure.
 
 <div class="nb-grid nb-grid-4">
     <div class="nb-stat">
@@ -533,6 +535,8 @@ The implementation spans data engineering, analytics engineering, business intel
 
 ### Departmental Business Challenges
 
+These challenges describe the broader organization. The current capstone addresses the selected analytical domains defined in the Project Scope section.
+
 <div class="nb-table-wrap">
     <table class="nb-table">
         <thead>
@@ -563,8 +567,20 @@ The implementation spans data engineering, analytics engineering, business intel
                 <td>Customer acquisition, campaign effectiveness and return on investment</td>
             </tr>
             <tr>
-                <td><strong>Technology</strong></td>
+                <td><strong>Technology &amp; Data</strong></td>
                 <td>Data integration, infrastructure, automation and data quality</td>
+            </tr>
+            <tr>
+                <td><strong>Sales &amp; Partnerships</strong></td>
+                <td>Merchant acquisition, commercial relationships and sales performance</td>
+            </tr>
+            <tr>
+                <td><strong>Legal &amp; Compliance</strong></td>
+                <td>Customer verification, privacy and compliance monitoring</td>
+            </tr>
+            <tr>
+                <td><strong>Human Resources</strong></td>
+                <td>Workforce planning, compensation, benefits and employee performance</td>
             </tr>
             <tr>
                 <td><strong>Executive Leadership</strong></td>
@@ -738,6 +754,39 @@ n8n serves as the workflow automation framework, supporting data movement, execu
 
 ## Project Scope
 
+NexaBridge Financial provides the organizational context for an end-to-end data ecosystem spanning payment processing, merchant services and consumer lending.
+
+### Business Scope
+
+The capstone focuses on three interconnected analytical domains:
+
+<div class="nb-grid nb-grid-3">
+    <div class="nb-card">
+        <span class="nb-project-number">DOMAIN 01</span>
+        <h3>Payment Operations &amp; Financial Performance</h3>
+        <p>Transaction volumes, payment failures, processing revenue, costs and profitability.</p>
+        <p><strong>Stakeholders:</strong> Operations and Finance.</p>
+    </div>
+    <div class="nb-card">
+        <span class="nb-project-number">DOMAIN 02</span>
+        <h3>Merchant Growth &amp; Commercial Performance</h3>
+        <p>Merchant acquisition, merchant revenue, sales performance and marketing effectiveness.</p>
+        <p><strong>Stakeholders:</strong> Sales &amp; Partnerships, Marketing and Finance.</p>
+    </div>
+    <div class="nb-card">
+        <span class="nb-project-number">DOMAIN 03</span>
+        <h3>Consumer Lending &amp; Risk Analytics</h3>
+        <p>Loan portfolio performance, repayment behaviour, delinquency and predictive risk assessment.</p>
+        <p><strong>Stakeholders:</strong> Risk Management and Finance.</p>
+    </div>
+</div>
+
+These domains establish the business requirements for implementing integrated data pipelines, centralized analytical storage, dimensional data models, statistical investigations, business intelligence reporting, predictive modelling and workflow automation.
+
+The selected business areas build on my professional background in banking operations, payment services, merchant support and financial information processing, while providing a practical environment for consolidating my graduate-level technical competencies.
+
+### Technical Scope
+
 The implementation consists of four interconnected technical projects, supported by shared automation and monitoring infrastructure.
 
 Each project represents a distinct professional role within the organization and contributes to the development of the overall data ecosystem.
@@ -831,6 +880,10 @@ Each project represents a distinct professional role within the organization and
         <li>End-to-end integration testing</li>
     </ul>
 </div>
+
+### Scope Boundaries
+
+The broader organizational structure establishes a foundation for future analytical initiatives without extending the current implementation beyond its defined objectives. Dedicated workforce, compliance and customer support analytics, advanced fraud detection and enterprise-wide reporting are outside the current scope. Supporting information may be incorporated where needed for the three selected domains.
 
 <a href="https://raw.githubusercontent.com/sandrai05/sandrai05.github.io/main/assets/nexabridge_images/NexaBridge%20Financial_%20Integrated%20Data%20Ecosystem.png"
    target="_blank"
@@ -995,7 +1048,7 @@ The capstone is organized into interconnected sections covering the complete dat
 
 <div class="nb-explore">
     <span class="nb-project-number">FOUNDATION</span>
-    <h3>Project Planning &amp; Architecture</h3>
+    <h3><a href="./nexabridge-planning.html">Project Planning &amp; Architecture</a></h3>
     <p>
         Business requirements, stakeholder needs, system
         architecture, technology selection, data source
