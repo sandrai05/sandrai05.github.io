@@ -60,6 +60,21 @@ and processes.
 ### Master of Data Science and Analytics
 **University of Calgary | Fall 2026**
 
+### NexaBridge Financial: End-to-End Financial Services Data Ecosystem
+**Personal Capstone | Fall 2026**
+
+<img src="https://raw.githubusercontent.com/sandrai05/sandrai05.github.io/main/assets/nexabridge_images/NexaBridge%20End-to-End%20Data%20Ecosystem.png"
+     alt="NexaBridge Financial data ecosystem architecture"
+     style="width: 100%; max-width: 650px; height: auto; border-radius: 10px;">
+
+A personal capstone consolidating my first semester of graduate study through an integrated data ecosystem for a fictional financial technology company. The project connects data engineering, analytics engineering, business intelligence, statistical modelling, predictive analytics and workflow automation.
+
+**Focus:** End-to-end data pipelines, analytical modelling, statistical analysis, business reporting and consumer lending risk.
+
+**Technology stack:** Python, R, SQL, PySpark, Databricks, Supabase, dbt Core, Power BI and n8n.
+
+[Explore the NexaBridge Financial capstone](./nexabridge.html)
+
 ### Preparing NorthCart for Black Friday
 **DATA 604: Working with Data at Scale | In progress**
 
